@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "team.lookingglass.mirrorlib.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SpreadingSnowyBlockMixin",
+    "crawlerapi.WallCrawlerMobMixin",
+    "world.BiomeMixin",
+    "world.NoiseGeneratorSettingsAccessor",
+    "world.patch.BiomeDataMixin",
+    "world.patch.FeatureUtilsMixin",
+    "world.patch.PlacementUtilsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "ClientItemInfoLoaderMixin",
+    "crawlerapi.WallCrawlerRendererMixin",
+    "crawlerapi.WallCrawlerRenderStateMixin"
+  ]
+}
